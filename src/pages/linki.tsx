@@ -36,6 +36,17 @@ const LinksPage = () => {
       <div className="links-page">
         <h1>@kjendrzyca</h1>
 
+        <p className="links-intro">🔥 Nowe:</p>
+
+        <div className="links-container">
+          <LinkButton
+            href="https://youtu.be/ZVAzlp4zAM4"
+            title='🎤 Podcast z @drogaprogramisty: "Shift left: najważniejsza praca dzieje się przed implementacją"'
+          />
+        </div>
+
+        <div className="links-divider" />
+
         <p className="links-intro">Pierwszy raz tutaj? Zacznij od ebooka.</p>
 
         <div className="links-container">
