@@ -1,7 +1,7 @@
 ---
 title: 'Gry'
 createdAt: '2026-05-09'
-updatedAt: '2026-08-02'
+updatedAt: '2026-12-14'
 published: true
 description: 'Moja osobista lista gier: co przeszedłem, kolejka, jak oceniam, i wszystko, co przykuło moją uwagę.'
 banner: './banner.jpg'
@@ -27,6 +27,15 @@ Legenda:
 
 ## Teraz
 
+- **GTA VI** / PS5
+  - Najprawdopodobniej jedno z największych wydarzeń rozrywki cyfrowej w historii. Chciałem być częścią tego wydarzenia i cieszę się, że jestem.
+  - Mimo że jestem w branży IT od lat, to ciężko zrozumieć, ile pracy i koordynacji wymagało stworzenie czegoś takiego.
+- **Forever Ago** / SD
+  - Widziałem na TGA w tym roku, a że lubię takie krótkie "jednodniowe" historie, to od razu odpaliłem.
+  - Niestety grze zdarza się zsoftlockować (przynajmniej na Steam Decku), więc trochę ostudziło to mój zapał na chwilę.
+
+## Paused
+
 - **Death Stranding 2** / PS5 / ❤️
   - Kocham serię.
   - Przerwałem jakiś czas temu po 70h grania, bo nie chciałem tak szybko przejść i robię dosłownie wszystko, co jest do zrobienia.
@@ -45,11 +54,8 @@ Legenda:
   - Wszystkie soulsy to mój [safe space](https://www.youtube.com/watch?v=5i_enopHsqg) i [guilty pleasure](https://www.youtube.com/watch?v=9hsdkYTjRBU).
   - Moja ulubiona seria gier. Uwielbiam klimat, artstyle, poziom trudności i to poczucie, że gra nie trzyma cię za rękę tylko pozwala na eksplorację i ją wynagradza. Zupełnie jak gry z dzieciństwa.
 - **Mad Max** / SD
-  - In progress od ponad roku.
+  - In progress od dłuższego czasu.
   - Trochę wypaliłem się otwartym światem, ale mega podoba mi się klimat i widoczki. Teraz od czasu do czasu kontynuuję na Steam Decku.
-
-## Paused
-
 - **Baldur's Gate 1** / SD, MacBook
   - Paused po 27h.
   - Gra wymaga myszy i klawiatury, bo interfejs na pada jest nieporęczny, a po 8h pracy przy kompie siedzenie przy biurku jest ostatnią rzeczą, którą chcę robić.
