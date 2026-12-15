@@ -1,5 +1,3 @@
-import React from 'react'
-
 // Custom SVG Icons matching the existing design style
 const ChecklistIcon = () => (
   <svg

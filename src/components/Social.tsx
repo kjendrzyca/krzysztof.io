@@ -1,4 +1,3 @@
-import React from 'react'
 import { config } from '../config'
 import type { ContentLanguage } from '@/lib/content-language'
 

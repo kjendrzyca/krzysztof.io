@@ -1,5 +1,4 @@
 import { useHasMounted } from '@/lib/hasMounted'
-import React from 'react'
 import { Sun, Moon } from './Icons'
 import { useTheme } from 'next-themes'
 

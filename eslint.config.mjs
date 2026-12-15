@@ -8,7 +8,7 @@ import prettier from 'eslint-plugin-prettier'
 import nextPlugin from '@next/eslint-plugin-next'
 
 export default [
-  { ignores: ['dist', '.next', 'out', 'node_modules'] },
+  { ignores: ['dist', '.next', 'out', 'node_modules', 'next-env.d.ts'] },
   {
     files: ['**/*.{js,jsx,ts,tsx}'],
     settings: {
