@@ -18,17 +18,13 @@ Gdy używam MacBooka na wbudowanym ekranie z notchem, a nie na zewnętrznym moni
 
 macOS nie daje niestety sensownego ([żadnego?](https://discussions.apple.com/thread/255568709?sortBy=rank)) wbudowanego narzędzia do zarządzania tym miejscem (ciekawi mnie, jakie oficjalne rozwiązanie sugerują inżynieży Apple'a).
 
-Istnieją rozwiązania 3rd-party:
+Istnieją rozwiązania 3rd-party i sprawdziłem trzy:
 
 - [Bartender](https://www.macbartender.com/) -> najpopularniejsze, ale płatne. Licencja dająca lifetime update'y kosztuje ponad 200 zł (kwiecień 2026).
 - [Ice](https://github.com/jordanbaird/Ice) -> alternatywa open source, która robi 80% roboty za free. Ostatni stabilny release wyszedł w październiku 2024.
-- [Thaw](https://github.com/thaw-app/Thaw) -> fork Ice, też open source i za darmo, ale cały czas rozwijany.
+- [Thaw](https://github.com/thaw-app/Thaw) -> fork Ice, też open source i za darmo, ale nadal rozwijany.
 
-Wcześniej korzystałem z Ice, ale nie jest już rozwijany, więc przesiadłem się na Thaw.
-
-Thaw ma import ustawień z Ice, ale w wersji `2.1.0` ten krok mi się nie pokazał, więc ustawienia przeniosłem ręcznie.
-
-Thaw 3 wymaga już macOS 27. Na Tahoe zostaję przy Thaw 2 (`brew install thaw-app/tap/thaw@2`).
+Wcześniej korzystałem z Ice, ale nie jest już rozwijany, więc przesiadłem się na Thaw. W wersji `2.1.0` nie pokazał mi się import ustawień z Ice, dlatego przeniosłem je ręcznie. Thaw 3 wymaga już macOS 27, więc na Tahoe zostaję przy Thaw 2 (`brew install thaw-app/tap/thaw@2`).
 
 Setup jest prosty:
 
