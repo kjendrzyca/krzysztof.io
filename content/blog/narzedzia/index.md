@@ -1,7 +1,7 @@
 ---
 title: 'Narzędzia, których używam'
 createdAt: '2021-05-29'
-updatedAt: '2026-06-18'
+updatedAt: '2026-12-15'
 published: true
 description: 'Zestaw narzędzi, który wypracowałem sobie w ciągu wielu lat testów.'
 ---
@@ -24,11 +24,11 @@ description: 'Zestaw narzędzi, który wypracowałem sobie w ciągu wielu lat te
 
 ## System
 
-- [AeroSpace](https://github.com/nikitabobko/AeroSpace) ([moja konfiguracja](https://github.com/kjendrzyca/dotfiles-mac))
+- [AeroSpace](https://github.com/nikitabobko/AeroSpace)
 - [Raycast](https://www.raycast.com/)
 - [Brave](https://brave.com/)
 - [1Password](https://1password.com/)
-- [Ice](https://github.com/jordanbaird/Ice) (gdy w menu barze brakuje miejsca)
+- [Thaw](https://github.com/thaw-app/Thaw) (gdy w menu barze brakuje miejsca)
 - [Aldente](https://apphousekitchen.com/) (sailing mode 40-80%)
 - [eqMac](https://eqmac.app/) ([AutoEq](https://autoeq.app/) dla słuchawek)
 - [OBS](https://obsproject.com/)
