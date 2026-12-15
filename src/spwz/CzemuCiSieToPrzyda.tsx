@@ -1,4 +1,3 @@
-import React from 'react'
 import ReactMarkdown from 'react-markdown'
 import { CenteredH2 } from '@/components/CenteredH2'
 

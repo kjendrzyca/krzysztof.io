@@ -1,4 +1,3 @@
-import React from 'react'
 import { CenteredH2 } from '@/components/CenteredH2'
 import { MarkdownWithHighlights } from '@/components/MarkdownWithHighlights'
 

@@ -1,4 +1,3 @@
-import React from 'react'
 import type { ContentLanguage } from '@/lib/content-language'
 
 type SubscribeKIOProps = {

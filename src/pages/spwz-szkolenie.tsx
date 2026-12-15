@@ -1,5 +1,4 @@
 /* eslint-disable @next/next/no-img-element */
-import React from 'react'
 import ReactMarkdown from 'react-markdown'
 import NextImage from 'next/image'
 import Head from 'next/head'
@@ -8,7 +7,7 @@ import { Layout } from '@/components/layout'
 import SEO from '@/components/seo'
 import { Highlight } from '@/components/Highlight'
 import { ResponsiveH1 } from '@/components/ResponsiveH1'
-import { Countdown } from '@/components/Countdown'
+// import { Countdown } from '@/components/Countdown'
 import { CenteredH2 } from '@/components/CenteredH2'
 import { MarkdownWithHighlights } from '../components/MarkdownWithHighlights'
 
