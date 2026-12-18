@@ -4,6 +4,8 @@ createdAt: '2021-06-03'
 updatedAt: '2025-03-19'
 published: true
 description: 'Mój sposób opisywania przemyśleń innych osób.'
+banner: './banner.png'
+bannerAlt: 'Pixel art: obraz w złotej ramie na ścianie, a przed nim sztaluga z tym samym pejzażem namalowanym po swojemu'
 ---
 
 Spisywanie notatek własnymi słowami, to główna składowa mojego systemu pracy już od dłuższego czasu.
