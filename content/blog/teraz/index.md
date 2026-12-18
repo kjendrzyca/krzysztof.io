@@ -1,7 +1,7 @@
 ---
 title: 'Czym się teraz zajmuję'
 createdAt: '2024-11-24'
-updatedAt: '2024-11-24'
+updatedAt: '2026-08-20'
 published: true
 ---
 
@@ -9,54 +9,32 @@ Na tej stronie zamieszczam informacje o tym, czym zajmuję się teraz i czym bę
 
 Inspiracja: https://nownownow.com/about
 
-## Skupiam się na sobie
+## Praca z agentami AI
 
-Ostatnie miesiące to intensywna praca nad programem SPWZ. Nie robiłem praktycznie nic innego, a wiele rzeczy chciałem.
+Na co dzień pracuję jako software engineer przy produkcie AI.
 
-Nazbierało mi się sporo prywatnych spraw, które będę teraz układał.
+Najwięcej czasu poświęcam teraz temu, jak poukładać pracę z agentami AI w dużym, istniejącym repo i zrobić to w taki sposób, żeby agent dowoził wysokiej jakości kod, w powtarzalny sposób.
 
-Chcę podsumować moje dotychczasowe zmagania z tworzeniem produktów online.
+## Własne narzędzia
 
-Mam też trochę materiałów na ten temat, które chcę przerobić.
+Buduję też własny zestaw narzędzi do tej pracy. Głównym projektem jest lokalne TUI, w którym mogę prowadzić kilka sesji agentów równocześnie, przełączać się między repo i pracować na osobnych worktree.
 
-Panuję też przerobić kilka książek, które czekają od dawna w kolejce. Ktoś jeszcze pamięta, jak obiecałem notatki z "Ego is the Enemy"? ;)
+Do tego dochodzi repo harness, skille, automatyzacje i lokalne pętle code review. Robię je wtedy, gdy podczas pracy trafiam na problem, którego nie rozwiązują gotowe narzędzia.
 
-Gdy wpadnie mi coś ciekawego w ręce, to się tym podzielę.
+## Szkolenia i konsultacje
 
-## SPWZ
+Od jakiegoś czasu prowadzę też szkolenia i konsultacje z AI Engineering. Pokazuję, jak poukładać repo i cały proces: od przygotowania zadania, przez planowanie i pracę z agentem, po testy i review.
 
-~~Druga edycja programu [skutecznapracawzespole.pl](https://skutecznapracawzespole.pl) cały czas trwa.~~
+Materiały biorę z tego, jak sam pracuję z agentami i jakie problemy rozwiązuję na co dzień. Każda firma jest na innym poziomie i ma inne problemy, więc najpierw sprawdzamy, co już działa i czego faktycznie brakuje.
 
-~~Zdzwaniamy się na live'ach, przegadujemy problemy i dobrze się bawimy. Zostało nam jeszcze 5 takich spotkań.~~
+Więcej informacji znajdziesz na stronie [Inżynieria oprogramowania z agentami AI](/ai-engineering/).
 
-~~Pracuję właśnie bonusowym materiałem o różnych rodzajach klientów i jak ich obsługiwać.~~
+## Dom i biuro
 
-~~Z tej okazji program będzie dostępny do kupienia w Black Friday, ale bardzo krótko i wyłącznie dla osób, które są zapisane na listę mailową lub zapytają o linka.~~
+Prywatnie dużym tematem jest przygotowanie budowy domu oraz osobnego biura i studia. Jesteśmy teraz na etapie projektów przyłączy, wentylacji, konstrukcji i uzgodnień.
 
-Done 🚀
+W biurze chcę od początku dobrze poukładać akustykę, wentylację oraz miejsce do pracy, słuchania muzyki i nagrywania szkoleń.
 
-## Następne projekty
+## Publikowanie
 
-Mam w planach kilka projektów, nad którymi chciałem pracować już od pewnego czasu.
-
-Część z nich dotyczy programowania, a część nie.
-
-Na razie nie podaję szczegółów, ponieważ priorytety mogą się zmieniać.
-
-O rozpoczęciu prac nad każdym z projektów będę informował na bieżąco, a towarzyszyć temu będą treści związane z danym tematem.
-
-To też oznacza, że social media będą odzwierciedleniem tego, co aktualnie robię.
-
-## Notatki
-
-Wszystko to będzie wiązać się z zapisywaniem dużej liczby notatek.
-
-Będę pokazywał to, co sobie zapisuję i jak to zapisuję.
-
-Chcę głębiej wejść w ten temat, bo duża ilość snu i zapisywanie notatek, to dla mnie dwa najważniejsze narzędzia produktywności.
-
-Ze snem cały czas się zmagam, więc dużo na ten temat nie powiem.
-
-Za to temat notatek mam rozpracowany od lat i chcę pokazać, co u mnie działa i jak może działać u Ciebie.
-
-Możesz spodziewać się większej ilości treści z tej kategorii.
+Publikuję nieregularnie. Ostatnio częściej aktualizuję żywe strony, takie jak [lista gier](/gry/) i [narzędzia, których używam](/narzedzia/), niż piszę nowe artykuły.
