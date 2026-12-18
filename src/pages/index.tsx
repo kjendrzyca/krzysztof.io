@@ -90,6 +90,12 @@ const BlogIndex = () => {
       <h3>Wpisy</h3>
       <ul className="index-links">
         <IndexLink
+          title="Jak rozmawiam o doświadczeniach"
+          slug="jak-rozmawiam-o-doswiadczeniach"
+          createdAt="2026-12-18"
+          hot
+        />
+        <IndexLink
           title="Mój setup macOS"
           slug="macos-setup"
           createdAt="2026-04-11"
