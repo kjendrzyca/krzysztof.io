@@ -9,7 +9,7 @@ Covers are drawn pixel by pixel in Python: a 180x120 canvas, upscaled 12x with n
 
 ## Steps
 
-1. **Scene.** Read the post. Settle with the user on one scene: two to four simple objects that carry the post's point (example: two chairs facing each other -> an arrow -> the same chairs side by side). Done when the user has named or accepted the scene.
+1. **Scene.** Read the post and propose two or three scenes, each two to four simple objects that carry the post's point (example: two chairs facing each other -> an arrow -> the same chairs side by side). Wait for the user's pick before drawing, also when the request is only "make a cover". Done when the user has named or accepted a scene.
 2. **Script.** For a new cover, copy `template.py` to `content/blog/<slug>/banner.py` and replace its sprite, layout and `TITLE`; to change a cover, edit its post's `banner.py`. Take canvas, palette, background, shadows, dust and saving from `pixelart.py`. Edit `pixelart.py` only for a change every cover should share; after such an edit, re-render every `content/blog/*/banner.py` and confirm each banner changed only as intended.
 3. **Render and look.** From the repo root run `uv run <this skill's directory>/render.py content/blog/<slug>/banner.py <out.png>` (uv installs the dependencies from `render.py`'s header) and view the PNG with your image-reading tool. Iterate until every object has a readable silhouette against the background, slanted parts have continuous fills, and the composition is centred. Then show the user and iterate on their feedback.
 4. **Place.** Render to `content/blog/<slug>/banner.png` and add to the post's frontmatter `banner: './banner.png'` and a `bannerAlt` with a short Polish description of the image.
