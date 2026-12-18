@@ -4,6 +4,8 @@ createdAt: '2021-05-19'
 updatedAt: '2022-01-17'
 published: true
 description: 'Taktyka i mindset, które pomagają szybko wystartować i tworzyć autentyczne treści w Internecie bez nadmiernego wysiłku.'
+banner: './banner.png'
+bannerAlt: 'Pixel art: otwarty notes z zapisanymi linijkami, zapalona świeca i ołówek'
 ---
 
 "Document, don't create" to słynne słowa Garego Vaynerchuka, które wypowiedział pewnie już milion razy.
