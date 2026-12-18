@@ -39,6 +39,10 @@ const LinksPage = () => {
 
         <div className="links-container">
           <LinkButton
+            href="https://krzysztof.io/jak-rozmawiam-o-doswiadczeniach/"
+            title='📝 Wpis: "Jak rozmawiam o doświadczeniach"'
+          />
+          <LinkButton
             href="https://youtu.be/ZVAzlp4zAM4"
             title='🎤 Podcast z @drogaprogramisty: "Shift left: najważniejsza praca dzieje się przed implementacją"'
           />
