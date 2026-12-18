@@ -1,7 +1,7 @@
 ---
 title: 'Dokumentuj zamiast tworzyć'
 createdAt: '2021-05-19'
-updatedAt: '2022-01-17'
+updatedAt: '2026-12-18'
 published: true
 description: 'Taktyka i mindset, które pomagają szybko wystartować i tworzyć autentyczne treści w Internecie bez nadmiernego wysiłku.'
 banner: './banner.png'
@@ -34,7 +34,7 @@ Takie podejście ściąga ze mnie narzut przekonywania innych do tego, że warto
 
 Cytując Garego: **Zacząłem tworzyć film dokumentalny, zamiast fabularnego.**
 
-Przy okazji to, że mam namacalne wyniki, nie oznacza, że moja interpretacja tego, jak je osiągnąłem, jest prawidłowa. Dokumentując swoje doświadczenia i proces, zwiększam szansę na to, że ktoś mnie potencjalnie wyprowadzi z błędu.
+Przy okazji to, że mam namacalne wyniki, nie oznacza, że moja interpretacja tego, jak je osiągnąłem, jest prawidłowa. Dokumentując swoje doświadczenia i proces, zwiększam szansę na to, że ktoś mnie potencjalnie [wyprowadzi z błędu](/jak-rozmawiam-o-doswiadczeniach/).
 
 ## “You should…” versus “my intuition says…”
 

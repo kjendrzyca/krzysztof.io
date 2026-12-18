@@ -8,7 +8,7 @@ banner: './banner.png'
 bannerAlt: 'Pixel art: dwa krzesła ustawione naprzeciw siebie, strzałka w dół i te same krzesła stojące obok siebie'
 ---
 
-Gdy z kimś rozmawiam (prywatnie, w pracy, na szkoleniach), to w większości wypadków staram się opisywać swoje obserwacje oraz doświadczenia, które doprowadziły do konkretnych wniosków i interpretacji.
+Gdy z kimś rozmawiam (prywatnie, w pracy, na szkoleniach), to w większości wypadków staram się [opisywać swoje obserwacje oraz doświadczenia](/dokumentuj-zamiast-tworzyc/), które doprowadziły do konkretnych wniosków i interpretacji.
 
 Opisując własne doświadczenia oraz interpretacje, nie twierdzę, że tak jest u wszystkich. Twierdzę, że tak jest u mnie. Że takie coś widzę u siebie lub że u mnie to działa.
 
