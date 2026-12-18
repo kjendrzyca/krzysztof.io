@@ -1,11 +1,11 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["pillow"]
+# dependencies = ["pillow", "uharfbuzz", "freetype-py"]
 # ///
 """Cover for "Jak rozmawiam o doświadczeniach".
 
 Two Scandinavian chairs facing each other, a thin arrow, the same chairs side by side.
-Usage: uv run covers/jak-rozmawiam-o-doswiadczeniach.py <out.png>
+Usage: uv run covers/jak-rozmawiam-o-doswiadczeniach.py <banner.png> [<instagram.png>]
 """
 import sys
 from pathlib import Path
@@ -15,9 +15,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from pixelart import (  # noqa: E402
     CRIMSON, GOLD, MUTED, WOOD_DARK, WOOD_OAK,
-    Spot, Sprite, background, blit, dust, new_canvas, palette, save, shadow, step,
+    Spot, Sprite, background, blit, dust, instagram, new_canvas, palette, save, shadow, step,
 )
 
+TITLE = ["Jak rozmawiam", "o doświadczeniach"]  # Instagram title lines
 TOP, BOT = 10, 74  # top edge of each chair row; chairs are 36 px tall
 
 
@@ -94,7 +95,7 @@ def arrow():
     return s
 
 
-def main(out):
+def main(out, ig_out=None):
     pa = palette(WOOD_OAK, CRIMSON)
     pb = palette(WOOD_DARK, GOLD)
     spots = [Spot(90, TOP + 35), Spot(90, BOT + 35)]
@@ -122,7 +123,9 @@ def main(out):
     blit(img, front, bx, BOT, pb)
 
     save(img, out)
+    if ig_out:
+        instagram(img, TITLE, ig_out)
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(*sys.argv[1:3])
