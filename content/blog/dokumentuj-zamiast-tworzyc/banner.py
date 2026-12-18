@@ -1,21 +1,11 @@
-# /// script
-# requires-python = ">=3.10"
-# dependencies = ["pillow", "uharfbuzz", "freetype-py"]
-# ///
 """Cover for "Dokumentuj zamiast tworzyć".
 
 An open notebook with handwriting, a lit candle in a brass holder, a pencil.
-Usage: uv run covers/dokumentuj-zamiast-tworzyc.py <banner.png> [<instagram.png>]
 """
 import math
 import random
-import sys
-from pathlib import Path
 
-sys.dont_write_bytecode = True
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-
-from pixelart import (  # noqa: E402
+from pixelart import (
     CRIMSON, GLOW_RAMP, GOLD, TEAL, Spot, Sprite, background, blit, dither_pick, dust,
     hex2rgb, instagram, new_canvas, palette, save, shadow,
 )
@@ -130,7 +120,3 @@ def main(out, ig_out=None):
     save(img, out)
     if ig_out:
         instagram(img, TITLE, ig_out, art_scale=8, rows=(18, 98))
-
-
-if __name__ == "__main__":
-    main(*sys.argv[1:3])

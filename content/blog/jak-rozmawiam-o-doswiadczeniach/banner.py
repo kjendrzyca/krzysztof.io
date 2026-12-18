@@ -1,19 +1,9 @@
-# /// script
-# requires-python = ">=3.10"
-# dependencies = ["pillow", "uharfbuzz", "freetype-py"]
-# ///
 """Cover for "Jak rozmawiam o doświadczeniach".
 
 Two Scandinavian chairs facing each other, a thin arrow, the same chairs side by side.
-Usage: uv run covers/jak-rozmawiam-o-doswiadczeniach.py <banner.png> [<instagram.png>]
 """
-import sys
-from pathlib import Path
 
-sys.dont_write_bytecode = True
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-
-from pixelart import (  # noqa: E402
+from pixelart import (
     CRIMSON, GOLD, MUTED, WOOD_DARK, WOOD_OAK,
     Spot, Sprite, background, blit, dust, instagram, new_canvas, palette, save, shadow, step,
 )
@@ -125,7 +115,3 @@ def main(out, ig_out=None):
     save(img, out)
     if ig_out:
         instagram(img, TITLE, ig_out)
-
-
-if __name__ == "__main__":
-    main(*sys.argv[1:3])
