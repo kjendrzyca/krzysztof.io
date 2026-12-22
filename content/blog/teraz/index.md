@@ -29,12 +29,6 @@ Materiały biorę z tego, jak sam pracuję z agentami i jakie problemy rozwiązu
 
 Więcej informacji znajdziesz na stronie [Inżynieria oprogramowania z agentami AI](/ai-engineering/).
 
-## Dom i biuro
-
-Prywatnie dużym tematem jest przygotowanie budowy domu oraz osobnego biura i studia. Jesteśmy teraz na etapie projektów przyłączy, wentylacji, konstrukcji i uzgodnień.
-
-W biurze chcę od początku dobrze poukładać akustykę, wentylację oraz miejsce do pracy, słuchania muzyki i nagrywania szkoleń.
-
 ## Publikowanie
 
 Publikuję nieregularnie. Ostatnio częściej aktualizuję żywe strony, takie jak [lista gier](/gry/) i [narzędzia, których używam](/narzedzia/), niż piszę nowe artykuły.
