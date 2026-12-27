@@ -1,7 +1,7 @@
 ---
 title: 'Gry'
 createdAt: '2026-05-09'
-updatedAt: '2026-12-14'
+updatedAt: '2026-12-27'
 published: true
 description: 'Moja osobista lista gier: co przeszedłem, kolejka, jak oceniam, i wszystko, co przykuło moją uwagę.'
 banner: './banner.jpg'
@@ -30,9 +30,6 @@ Legenda:
 - **GTA VI** / PS5
   - Najprawdopodobniej jedno z największych wydarzeń rozrywki cyfrowej w historii. Chciałem być częścią tego wydarzenia i cieszę się, że jestem.
   - Mimo że jestem w branży IT od lat, to ciężko zrozumieć, ile pracy i koordynacji wymagało stworzenie czegoś takiego.
-- **Forever Ago** / SD
-  - Widziałem na TGA w tym roku, a że lubię takie krótkie "jednodniowe" historie, to od razu odpaliłem.
-  - Niestety grze zdarza się zsoftlockować (przynajmniej na Steam Decku), więc trochę ostudziło to mój zapał na chwilę.
 
 ## Paused
 
@@ -94,6 +91,10 @@ Legenda:
 
 ### 2026
 
+- **Forever Ago** / 5️⃣ / SD
+  - Widziałem na TGA w tym roku, a że lubię takie krótkie "jednodniowe" historie, to od razu odpaliłem.
+  - Piękna historia o przemijaniu i akceptacji tego, że nie wszystko w życiu da się zaplanować. Pozytywne nastawienie pomaga za to znaleźć kolejne relacje i doświadczenia, które mogą dać nam szczęście. O ile sobie na to pozwolimy.
+  - Niestety w jednym miejscu gra się zsoftlockowała (przynajmniej na Steam Decku), co na chwilę ostudziło mój zapał. Na szczęście dalej było już OK.
 - **GTA V** / 5️⃣ / PS5
   - Miałem odpalać od czasu do czasu, a skończyło się na tym, że wszedłem na pełnej.
   - Momentami ciężko było mi uwierzyć, że gra powstała w 2013 roku, bo wyprzedza sporo tego, co wychodzi obecnie.
