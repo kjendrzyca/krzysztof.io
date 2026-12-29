@@ -40,8 +40,7 @@ const LinksPage = () => {
         <div className="links-container">
           <LinkButton
             href="https://garden.krzysztof.io/"
-            title="🌱 Garden - moja aplikacja do notatek w Markdownie"
-            description="Pierwsza alfa na Maca z Apple silicon. Na razie tylko do czytania."
+            title="🌱 Garden - moja aplikacja do wyświetlania notatek md (edycja w trakcie budowy)"
           />
           <LinkButton
             href="https://krzysztof.io/jak-rozmawiam-o-doswiadczeniach/"
