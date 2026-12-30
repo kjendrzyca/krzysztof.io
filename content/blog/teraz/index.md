@@ -1,7 +1,7 @@
 ---
 title: 'Czym się teraz zajmuję'
 createdAt: '2024-11-24'
-updatedAt: '2026-08-20'
+updatedAt: '2026-12-30'
 published: true
 ---
 
@@ -20,6 +20,8 @@ Najwięcej czasu poświęcam teraz temu, jak poukładać pracę z agentami AI w 
 Buduję też własny zestaw narzędzi do tej pracy. Głównym projektem jest lokalne TUI, w którym mogę prowadzić kilka sesji agentów równocześnie, przełączać się między repo i pracować na osobnych worktree.
 
 Do tego dochodzi repo harness, skille, automatyzacje i lokalne pętle code review. Robię je wtedy, gdy podczas pracy trafiam na problem, którego nie rozwiązują gotowe narzędzia.
+
+Poza tym buduję [Garden](https://garden.krzysztof.io/), aplikację, która pokazuje zwykłe pliki Markdown jako outline. Na razie służy tylko do czytania, a nad edycją pracuję.
 
 ## Szkolenia i konsultacje
 

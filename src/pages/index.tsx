@@ -50,20 +50,29 @@ const BlogIndex = () => {
       <p>Nazywam się Krzysztof Jendrzyca i na codzień pracuję jako fullstack engineer.</p>
 
       <p>
-        Ta <a href="https://joelhooks.com/digital-garden">strona</a> to baza wypadowa moich
-        projektów.
+        Na tej <a href="https://joelhooks.com/digital-garden">stronie</a> znajdziesz{' '}
+        <Link href="/dokumentuj-zamiast-tworzyc/">opis moich doświadczeń</Link>, obserwacje oraz
+        notatki dotyczące tematów, które mnie obecnie interesują: tworzenie treści, notatek,
+        produktów, produktywność, programowanie i praca w IT, technologie webowe.
       </p>
 
-      <p>
-        Znajdziesz tutaj <Link href="/dokumentuj-zamiast-tworzyc/">opis moich doświadczeń</Link>,
-        obserwacje oraz notatki dotyczące tematów, które mnie obecnie interesują: tworzenie treści,
-        notatek, produktów, produktywność, programowanie i praca w IT, technologie webowe.
-      </p>
+      <p>Jest to też baza wypadowa moich projektów:</p>
+
+      <ul>
+        <li>
+          <a href="https://garden.krzysztof.io/">Garden</a> - aplikacja na macOS, która pokazuje
+          pliki Markdown jako outline (wczesna alfa, na razie tylko do czytania)
+        </li>
+        <li>
+          <a href="https://nothinkdo.app">NoThinkDo</a> - aplikacja do zadań
+        </li>
+        <li>
+          <Link href="/spwz/">&quot;Skuteczna Praca w Zespole&quot;</Link> - program szkoleniowy
+        </li>
+      </ul>
 
       <p>
-        Mój ostatni projekt to program szkoleniowy{' '}
-        <Link href="/spwz/">&quot;Skuteczna Praca w Zespole&quot;</Link>, a{' '}
-        <Link href="/teraz/">tutaj</Link> możesz przeczytać, czym się teraz zajmuję.
+        <Link href="/teraz/">Tutaj</Link> możesz przeczytać, czym się teraz zajmuję.
       </p>
 
       <p>
